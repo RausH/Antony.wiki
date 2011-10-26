@@ -1,1 +1,0 @@
-This pages describes the way Antony is installed on different operating systems.
