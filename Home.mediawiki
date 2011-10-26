@@ -11,7 +11,7 @@ After you downloaded the release of Antoy, copy the distributed files to a local
 For convenience you can create a shortcut to the executable file on windows. Or setup a [[Shortcuts|*.desktop]] file on Linux based operating systems.
 
 == Functions ==
-This program has been designed with a group of up to 20 people who want to maintain a common photo collection. Accordingly it features the following functions: 
+This program has been designed with a group of up to 20 people, who want to maintain a common photo collection, in mind. Accordingly it features the following functions: 
 * Insert images into the database
 * Assign meta data to single images and groups
 ** Event name, event location, event typ
@@ -22,7 +22,10 @@ This program has been designed with a group of up to 20 people who want to maint
 * Search for images fitting any combination of keywords (even blank search is possible for images where no meta data is available)
 * Export single images or groups and meta data to any folder of your choice
 * Synchronizing or merging of databases
+* View enlarged versions of these images using the Antony Viewer
 
 
+
+In general the main window is divided into two parts. On the left hand side you see the area where you can enter meta data or access the database. On the right hand side there is the thumbnail representation of the images. These thumbnails are generated form images you recently added to the database or searched in the database.
 
 [[FAQ]]
