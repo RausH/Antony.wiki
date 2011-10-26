@@ -3,21 +3,13 @@ On Linux based systems *.desktop files are used as a standard for providing info
 === Systems using Python 2 as default: ===
 <pre>
 [Desktop Entry]
-
 Exec=<path to>/Antony.py
-
 GenericName=Database for Photos and Images
-
 Icon=<path to>/icon.png
-
 Name=Image database - Antony
-
 Path=<path to>
-
 StartupNotify=true
-
 Terminal=false
-
 Type=Application
 </pre>
 
@@ -25,18 +17,11 @@ Type=Application
 <pre>
 [Desktop Entry]
 Exec=python2 <path to>/Antony.py
-
 GenericName=Database for Photos and Images
-
 Icon=<path to>/icon.png
-
 Name=Image database - Antony
-
 Path=<path to>
-
 StartupNotify=true
-
 Terminal=false
-
 Type=Application
 </pre>
