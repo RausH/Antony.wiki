@@ -28,7 +28,7 @@ This program has been designed with a group of up to 20 people, who want to main
 Right after the start of Antony you are greeted with a dialog where you can choose to load an existing or create a new [[database]] ([[Synchronizing|"master"]]). This is important since you can not use Antony without specifying a database. After that you can use Antony according to your agenda.
 
 
-In general the main window is divided into two parts. On the left hand side you see the area where you can enter meta data or access the database. On the right hand side there is the thumbnail representation of the images. These thumbnails are generated form images you recently added to the database or searched in the database.
+In general the main window is divided into two parts. On the left hand side you see the area where you can enter meta data or access the database. On the right hand side there is the thumbnail representation of the images. These thumbnails are generated from images you recently added to the database or searched in the database.
 
 ==== Buttons and boxes on the left side ====
 * "Load Image(s)": opens a dialog for selecting one or more images. The selected images are inserted into the database.
