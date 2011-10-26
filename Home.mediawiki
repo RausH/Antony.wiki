@@ -1,6 +1,5 @@
 Welcome to the Antony wiki!
 
-Please be patient i am setting up a new wiki today (26.10.2011).
 This wiki aims to describe the functions and features of Antony and to provide help.
 
 == Installation ==
@@ -14,7 +13,7 @@ For convenience you can create a shortcut to the executable file on Windows. Or 
 This program has been designed with a group of up to 20 people, who want to maintain a common photo collection, in mind. Accordingly it features the following functions: 
 * Insert images into the database
 * Assign meta data to single images and groups
-** Event name, event location, event typ
+** Event name, event location, event type
 ** Year
 ** Photographer
 ** People on images
@@ -22,11 +21,24 @@ This program has been designed with a group of up to 20 people, who want to main
 * Search for images fitting any combination of keywords (even blank search is possible for images where no meta data is available)
 * Export single images or groups and meta data to any folder of your choice
 * Synchronizing or merging of databases
+* Images are identified using md5 sums
 * View enlarged versions of these images using the Antony Viewer
+
 === Using Antony ===
-Right after the start of Antony you are greeted with a dialog where you can choose to load an existing or create a new database. This is important since you can not use Antony without specifying a database. After that you can use Antony according to your agenda.
+Right after the start of Antony you are greeted with a dialog where you can choose to load an existing or create a new database ("master"). This is important since you can not use Antony without specifying a database. After that you can use Antony according to your agenda.
 
 
 In general the main window is divided into two parts. On the left hand side you see the area where you can enter meta data or access the database. On the right hand side there is the thumbnail representation of the images. These thumbnails are generated form images you recently added to the database or searched in the database.
 
+==== Buttons and boxes on the left side ====
+* "Load Image(s)": opens a dialog for selecting one or more images. The selected images are inserted into the database.
+* "Clear display": removes all images from the thumbnail area and resets all data entry boxes. Accordingly the Antony Viewer is closed too.
+* Data entry boxes: enter the text, tags and meta data for images in the matching boxes. [[Names]] have to entered in the way indicated above the boxes. Antony only accepts names containing two ; .
+** "Remove": removes the selected name from the name list.
+** "Remove all": clears the name list.
+* "Search": uses the keywords entered in the data entry boxes. Images which match all these criteria are displayed as search result in the thumbnail area.
+* "Record for all": inserts all the data given in the entry boxes for all thumbnails currently found on the right side.
+* "Export all": exports all images and associated meta data represented by the thumbnails to a folder of your choice.
+* Radio buttons, "Clicking on single image results in:": selects between inserting data for the image specified by a single mouse click and exporting this image and associated meta data.
+* "Synchronize 2 databases": opens a dialog for selecting a second database ("sync"). Meta data found in "sync" but not in "master" is added to master. Images found in "sync" but not in "master" are inserted into "master". No information in master is deleted or overwritten.
 [[FAQ]]
