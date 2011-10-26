@@ -1,5 +1,6 @@
 Welcome to the Antony wiki!
 
+Please be patient i am setting up a new wiki today (26.10.2011).
 This wiki aims to describe the functions and features of Antony and to provide help.
 
 Installation [[Installation]]
