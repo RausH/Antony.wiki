@@ -1,7 +1,8 @@
 The search functionality of Antony enables you to search and find any image you wish in your database. 
 
-Before hitting the "Search" button you have to enter keywords in the appropriate data entry box. For instance you search for images from 1984, you enter 1984 into the "Year" data box and then hit "Search". In case you enter data into more than one box, the result will show images where all keywords are true (keywords are linked by AND). Searching for comments, you only need to enter part of the comment. e.g. Comment: "group image and landscape". You will find this image if you enter "landscape" or "ands" or "group" etc. into the comment box. Of course you can search for comments and other meta data at the same time.
-
+Before hitting the "Search" button you have to enter keywords in the appropriate data entry box. For instance you search for images from 1984, you enter 1984 into the "Year" data box and then hit "Search". In case you enter data into more than one box, the result will show images where all keywords are true (keywords are linked by AND). Searching for comments, you only need to enter part of the comment. e.g. Comment: "group image and landscape". You will find this image if you enter "landscape" or "ands" or "group" etc. into the comment box. Of course you can search for comments and other meta data at the same time. 
+### Empty search
+The procedure described above ignores empty boxes, as long as at least one search term is entered.
 If you do not enter any keyword into the boxes, the database is searched for images which have no tags. Use this function to find images where you did not enter any meta data.
 
 ### Special use case:
