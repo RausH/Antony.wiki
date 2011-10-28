@@ -16,7 +16,7 @@ This program has been designed with a group of up to 20 people, who want to main
 ** Event name, event location, event type
 ** Year
 ** Photographer
-** People on images
+** [[People]] on images
 ** Additional comments
 * [[Search]] for images fitting any combination of keywords (even blank search is possible for images where no meta data is available)
 * Export single images or groups and meta data to any folder of your choice
