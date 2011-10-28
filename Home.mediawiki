@@ -22,7 +22,7 @@ This program has been designed with a group of up to 20 people, who want to main
 * [[Export Images|Export]] single images or groups and meta data to any folder of your choice
 * [[Synchronizing]] or merging of databases
 * Images are identified using md5 sums
-* View enlarged versions of these images using the Antony Viewer
+* View enlarged versions of these images using the [[Antony Viewer]]
 
 === Using Antony ===
 Right after the start of Antony you are greeted with a dialog where you can choose to load an existing or create a new [[database]] ([[Synchronizing|"master"]]). This is important since you can not use Antony without specifying a database. After that you can use Antony according to your agenda.
@@ -33,7 +33,7 @@ In general the main window is divided into two parts. On the left hand side you 
 ==== Buttons and boxes on the left side ====
 * [[Adding Images|"Load Image(s)"]]: opens a dialog for selecting one or more images. The selected images are inserted into the database.
 * "Clear display": removes all images from the thumbnail area and resets all data entry boxes. Accordingly the Antony Viewer is closed too.
-* Data entry boxes: enter the text, tags and meta data for images in the matching boxes. [[Names]] have to entered in the way indicated above the boxes. Antony only accepts names containing two ; .
+* Data entry boxes: enter the text, tags and meta data for images in the matching boxes. [[Names]] have to be entered in the way indicated above the boxes. Antony only accepts names containing two ; .
 ** "Remove": removes the selected name from the name list.
 ** "Remove all": clears the name list.
 * "[[Search]]": uses the keywords entered in the data entry boxes. Images which match all these criteria are displayed as search result in the thumbnail area.
@@ -45,6 +45,6 @@ In general the main window is divided into two parts. On the left hand side you 
 ==== Thumbnails on the right side ====
 * Mouse over: displays tooltip showing all available meta data.
 * Single click: inserts data into the database or exports the clicked image.
-* Double click: starts Antony Viewer to display an enlarged version the clicked image.
+* Double click: starts [[Antony Viewer]] to display an enlarged version the clicked image.
 ** "Antony Viewer": zooming using the mouse wheel
 ** "Antony Viewer": rotating images by 90° using "r" or "l"
