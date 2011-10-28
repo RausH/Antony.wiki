@@ -1,6 +1,6 @@
 Welcome to the Antony wiki!
 
-This wiki aims to describe the functions and features of Antony and to provide help.
+This wiki aims to describe the functions and features of Antony and to provide help and background info.
 
 == Installation ==
 Antony [[Dependencies|depends]] on Python and PyQt4. Both of them are available for a broad range of operating systems. 
@@ -19,7 +19,7 @@ This program has been designed with a group of up to 20 people, who want to main
 ** [[People]] on images
 ** Additional [[Comments|comments]]
 * [[Search]] for images fitting any combination of keywords (even blank search is possible for images where no meta data is available)
-* Export single images or groups and meta data to any folder of your choice
+* [[Export Images|Export]] single images or groups and meta data to any folder of your choice
 * [[Synchronizing]] or merging of databases
 * Images are identified using md5 sums
 * View enlarged versions of these images using the Antony Viewer
