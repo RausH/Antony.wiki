@@ -1,0 +1,1 @@
+Images selected for export are copied to a folder you choose. In addition to the images the associated metadata is saved to a plain text file using the same file name as the image (e.g. house.jpg and house.txt).
