@@ -31,7 +31,7 @@ Right after the start of Antony you are greeted with a dialog where you can choo
 In general the main window is divided into two parts. On the left hand side you see the area where you can enter meta data or access the database. On the right hand side there is the thumbnail representation of the images. These thumbnails are generated from images you recently added to the database or searched in the database.
 
 ==== Buttons and boxes on the left side ====
-* "Load Image(s)": opens a dialog for selecting one or more images. The selected images are inserted into the database.
+* [[Adding Images|"Load Image(s)"]]: opens a dialog for selecting one or more images. The selected images are inserted into the database.
 * "Clear display": removes all images from the thumbnail area and resets all data entry boxes. Accordingly the Antony Viewer is closed too.
 * Data entry boxes: enter the text, tags and meta data for images in the matching boxes. [[Names]] have to entered in the way indicated above the boxes. Antony only accepts names containing two ; .
 ** "Remove": removes the selected name from the name list.
