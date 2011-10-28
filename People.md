@@ -1,3 +1,3 @@
 Entering the [names](Names) of people on an image is done using the box labeled "People". However to be able to enter the names of all people you find on one image at once it has been necessary to provide a people list (the box beneath the "Remove" buttons). Only names which appear in this list are inserted into the database. To make them appear there you have to press "enter".
 
-In general you can add an almost infinite number of people to one image. 
+In general you can add an almost infinite number of people to one image. You do not need to enter them all at once. Adding additional people later on is not a problem. Just enter the name and click on the image.
