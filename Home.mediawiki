@@ -7,7 +7,9 @@ Antony [[Dependencies|depends]] on Python and PyQt4. Both of them are available 
 
 After you downloaded the release of Antony, copy the distributed files to a local folder of your choice. The program is started by executing Antony.py. On Windows you can optionally rename Antony.py to Antony.pyw. This step hides the python window.
 
-For convenience you can create a shortcut to the executable file on Windows. Or setup a [[*.desktop]] file on Linux based operating systems.
+For convenience you can create a shortcut to the executable file on MS Windows. Or setup a [[*.desktop]] file on Linux based operating systems.
+
+Alternatively you can download a complete installer for MS Windows. In this case you do not have to care about the dependencies as they are included in the installer. [[https://github.com/RausH/Antony/downloads | Download ]]
 
 == Functions ==
 This program has been designed with a group of up to 20 people, who want to maintain a common photo collection, in mind. Accordingly it features the following functions: 
