@@ -5,4 +5,4 @@ Search and install these packages using the package management system of your di
 # Windows
 Download the install files for [Python 2](http://www.python.org) and for [PyQt4](http://www.riverbankcomputing.co.uk/) from the respective sites in the internet. It is important to first install Python and after that PyQt4.
 
-Alternatively you can install Antony using the installer program for Windows. This installer includes all dependencies and Antony.
+Alternatively you can install Antony using the [installer program](https://github.com/RausH/Antony/downloads) for Windows. This installer includes all dependencies and Antony.
