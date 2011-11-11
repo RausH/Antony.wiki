@@ -42,7 +42,7 @@ In general the main window is divided into two parts. On the left hand side you 
 * "Record for all": inserts all the data given in the entry boxes for all thumbnails currently found on the right side.
 * "Export all": exports all images and associated meta data represented by the thumbnails to a folder of your choice.
 * Radio buttons, "Clicking on single image results in:": selects between inserting data for the image specified by a '''single mouse click''' and exporting this image and associated meta data.
-* [[Synchronizing|"Synchronize 2 databases":]] opens a dialog for selecting a second database ("sync"). Meta data found in "sync" but not in "master" is added to master. Images found in "sync" but not in "master" are inserted into "master". No information in master is deleted or overwritten.
+* [[Synchronizing|"Synchronize 2 databases":]] opens a dialog for selecting a second database ("sync"). Meta data found in "sync" but not in "master" is added to "master". Images found in "sync" but not in "master" are inserted into "master". No information in master is deleted or overwritten.
 
 ==== Thumbnails on the right side ====
 * Mouse over: displays tooltip showing all available meta data.
