@@ -13,7 +13,7 @@ Alternatively you can download a complete installer for MS Windows. In this case
 
 == Functions ==
 This program has been designed with a group of up to 20 people, who want to maintain a common photo collection, in mind. Accordingly it features the following functions: 
-* Insert images into the [[database]]
+* [[Adding Images|"Insert"]] images into the [[database]]
 * Assign meta data to single images and groups
 ** Event name, event location, event type
 ** Year
