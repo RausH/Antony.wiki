@@ -6,7 +6,7 @@ Comment: "Group image" -> in database: "Group image; "
 
 New comment: "House" -> in database: "Group image; House; "
 
-Add more than one comment at a time just separate them by ;
+##### Add more than one comment at a time just separate them by ;
 
 Comment: "Garden; Pond; Duck;" -> in database: "Garden; Pond; Duck; "
 
