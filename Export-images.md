@@ -1,1 +1,3 @@
 Images selected for export are copied to a folder you choose. In addition to the images the associated metadata is saved to a plain text file using the same file name as the image (e.g. house.jpg and house.txt).
+
+Images can be selected for export by setting the radiobutton to "Export" and clicking on the respective images. Exporting all images displayed on the right side can be achieved by pushing the "Export All" button.
