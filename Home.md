@@ -5,7 +5,7 @@ This wiki aims to describe the functions and features of Antony and to provide h
 == Installation ==
 Antony [[Dependencies|depends]] on Python and PyQt4. Both of them are available for a broad range of operating systems. 
 
-After you downloaded the release of Antony, copy the distributed files to a local folder of your choice. The program is started by executing Antony.py. On Windows you can optionally rename Antony.py to Antony.pyw. This step hides the python window.
+After you [downloaded](https://github.com/RausH/Antony/zipball/Rc_20) the release of Antony, copy the distributed files to a local folder of your choice. The program is started by executing Antony.py. On Windows you can optionally rename Antony.py to Antony.pyw. This step hides the python window.
 
 For convenience you can create a shortcut to the executable file on MS Windows. Or setup a [[*.desktop]] file on Linux based operating systems.
 
