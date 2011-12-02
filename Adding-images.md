@@ -5,4 +5,4 @@ There a different ways to add new images to the database.
 If you add an image which is already inserted into the database. Antony identifies it using its md5 sum, loads the corresponding metadata and displays a thumbnail on the right side. 
 
 
-To avoid naming conflicts the images files are renamed. The new file name starts with the date of the day you add it to the database (YYYYMMDD) this is followed by the last two folders of the path to the original image and finally there is the original file name. In the rear cases where there would still be conflicts a number will be attached to the end of the filename. 
+To avoid naming conflicts the image files are renamed. The new file name starts with the date of the day you add it to the database (YYYYMMDD) this is followed by the last two folders of the path to the original image and finally there is the original file name. In the rear cases where there would still be conflicts a number will be attached to the end of the filename. 
